@@ -1,0 +1,11 @@
+rngdetect screen of screen/pcoa_series.csv (36 sequences; CPU, --deep, default index, all generators and seeds)
+analysed_at 2026-11-20T20:16:27+00:00; 36 sequences; 8 hits
+
+tier 1  INT (BL) PCoA1   matlab:normal seed 789 draws 0-27  n=28  a=-0.05001 b=0.04500  max residual 1.6e-06
+tier 1  INT (BL) PCoA2   matlab:normal seed 789 draws 28-55  n=28  a=0.01000 b=0.04000  max residual 5.6e-07
+tier 1  CTR (BL) PCoA1   matlab:normal seed 789 draws 56-83  n=28  a=-0.00001 b=0.04500  max residual 1.7e-06
+tier 1  CTR (BL) PCoA2   matlab:normal seed 789 draws 84-111  n=28  a=-0.02000 b=0.04000  max residual 2.2e-06
+tier 1  INT (W24) PCoA1  matlab:normal seed 789 draws 112-139  n=28  a=0.17999 b=0.03500  max residual 2.6e-06
+tier 1  INT (W24) PCoA2  matlab:normal seed 789 draws 140-167  n=28  a=0.12000 b=0.03500  max residual 7.1e-07
+tier 1  CTR (W24) PCoA1  matlab:normal seed 789 draws 168-195  n=28  a=-0.15001 b=0.03500  max residual 1.6e-06
+tier 1  CTR (W24) PCoA2  matlab:normal seed 789 draws 196-223  n=28  a=-0.12000 b=0.03500  max residual 2.0e-06
